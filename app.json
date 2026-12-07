@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Task 3 · Platform styling",
+    "slug": "rn-task-3-platform-styling",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0b1020",
+    "ios": { "supportsTablet": true },
+    "android": { "predictiveBackGestureEnabled": false }
+  }
+}
